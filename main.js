@@ -50,6 +50,6 @@ if (form) {
       invalid[0].focus();
       return;
     }
-    status.textContent = "This is a draft, so the form isn't connected yet. Please email mail@c-zero.co.";
+    status.textContent = "This is a draft, so the form isn't connected yet. Please email mail@c-zero.in.";
   });
 }
