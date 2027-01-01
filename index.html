@@ -16,9 +16,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..700&amp;display=swap">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=3">
   <script>document.documentElement.className = 'js';</script>
-  <script src="main.js" defer></script>
+  <script src="main.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -26,7 +26,7 @@
     <div class="wrap header-row">
       <a class="logo-link" href="index.html"><span class="logo"><img src="img/logo-white.svg" alt="CZero" width="375" height="375"></span></a>
       <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span class="menu-bars" aria-hidden="true"></span>Menu
+        <span class="sr">Menu</span><span class="menu-bars" aria-hidden="true"></span>
       </button>
       <nav id="site-nav" aria-label="Main">
         <ul>
@@ -93,16 +93,8 @@
 
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap contact-grid">
-        <div>
-          <h2 id="contact-title">Contact us</h2>
-          <div class="direct">
-            <a class="big" href="tel:+919746476777">+91 9746476777</a>
-            <a class="big" href="mailto:mail@c-zero.in">mail@c-zero.in</a>
-            <address>Kinfra Hi-Tech Park<br>Kalamassery, India
-              <a href="https://www.google.com/maps/search/?api=1&amp;query=Kinfra+Hi-Tech+Park%2C+Kalamassery%2C+India">Open in Google Maps</a></address>
-          </div>
-        </div>
-        <div>
+        <h2 id="contact-title">Contact us</h2>
+        <div class="contact-main">
           <noscript>
             <style>.contact-form { display: none; }</style>
             <p>The form needs JavaScript. Please email <a href="mailto:mail@c-zero.in">mail@c-zero.in</a>.</p>
@@ -141,6 +133,12 @@
             </div>
           </form>
         </div>
+        <dl class="direct">
+          <div><dt>Phone</dt><dd><a class="big" href="tel:+919746476777">+91 97464 76777</a></dd></div>
+          <div><dt>Email</dt><dd><a class="big" href="mailto:mail@c-zero.in">mail@c-zero.in</a></dd></div>
+          <div><dt>Address</dt><dd>Kinfra Hi-Tech Park<br>Kalamassery, India<br>
+            <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Kinfra+Hi-Tech+Park%2C+Kalamassery%2C+India">Open in Google Maps</a></dd></div>
+        </dl>
       </div>
     </section>
   </main>

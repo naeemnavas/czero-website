@@ -4,6 +4,9 @@ const nav = document.getElementById('site-nav');
 function setMenu(open) {
   button.setAttribute('aria-expanded', String(open));
   nav.classList.toggle('open', open);
+  document.documentElement.classList.toggle('menu-open', open);
+  // Keep keyboard focus inside the open menu
+  document.querySelectorAll('main, footer').forEach((el) => { el.inert = open; });
 }
 button.addEventListener('click', () => setMenu(button.getAttribute('aria-expanded') !== 'true'));
 nav.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
@@ -13,6 +16,8 @@ document.addEventListener('keydown', (e) => {
     button.focus();
   }
 });
+
+matchMedia('(min-width: 641px)').addEventListener('change', () => setMenu(false));
 
 const form = document.querySelector('.contact-form');
 if (form) {
